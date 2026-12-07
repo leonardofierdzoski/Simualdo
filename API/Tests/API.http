@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:5000
+@chamadoId = 1
+
+###
+GET {{baseUrl}}/
+
+###
+GET {{baseUrl}}/api/chamado/listar
+
+###
+POST {{baseUrl}}/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+  "descricao": "Trocar memórias"
+}
+
+###
+PATCH {{baseUrl}}/api/chamado/alterar/{{chamadoId}}
+
+###
+GET {{baseUrl}}/api/chamado/naoresolvidos
+
+###
+GET {{baseUrl}}/api/chamado/resolvidos
